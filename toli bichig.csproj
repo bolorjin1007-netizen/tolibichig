@@ -12,9 +12,13 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+	  <None Include=".github\workflows\build.yml" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="System.Data.SQLite" Version="2.0.4" />
 		<!-- SQLite-ийн хөдөлгүүр (e_sqlite3.dll) -->
-		<PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.1.10" />
+		<PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="2.0.4" />
 	</ItemGroup>
 
 </Project>

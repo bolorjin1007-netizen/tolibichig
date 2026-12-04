@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -266,14 +266,14 @@
             dgvSaved.BackgroundColor = Color.White;
             dgvSaved.BorderStyle = BorderStyle.None;
             dgvSaved.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(192, 255, 192);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle2.ForeColor = Color.Green;
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(192, 255, 192);
-            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(40, 100, 50);
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
-            dgvSaved.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(192, 255, 192);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle1.ForeColor = Color.Green;
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(192, 255, 192);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(40, 100, 50);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dgvSaved.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             dgvSaved.ColumnHeadersHeight = 34;
             dgvSaved.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvSaved.Columns.AddRange(new DataGridViewColumn[] { colSaved });
