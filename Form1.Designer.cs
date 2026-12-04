@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             label1 = new Label();
             label2 = new Label();
             label3 = new Label();
@@ -56,6 +56,7 @@
             label8 = new Label();
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
+            btnAbout = new Button();
             ((System.ComponentModel.ISupportInitialize)dgWords).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvSaved).BeginInit();
             statusStrip1.SuspendLayout();
@@ -265,14 +266,14 @@
             dgvSaved.BackgroundColor = Color.White;
             dgvSaved.BorderStyle = BorderStyle.None;
             dgvSaved.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
-            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(192, 255, 192);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dataGridViewCellStyle1.ForeColor = Color.Green;
-            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(192, 255, 192);
-            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(40, 100, 50);
-            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
-            dgvSaved.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(192, 255, 192);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            dataGridViewCellStyle2.ForeColor = Color.Green;
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(192, 255, 192);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(40, 100, 50);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.True;
+            dgvSaved.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dgvSaved.ColumnHeadersHeight = 34;
             dgvSaved.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dgvSaved.Columns.AddRange(new DataGridViewColumn[] { colSaved });
@@ -321,11 +322,22 @@
             toolStripStatusLabel1.Text = "Нийт: 10 үг · Санасан: 0";
             toolStripStatusLabel1.Click += toolStripStatusLabel1_Click;
             // 
+            // btnAbout
+            // 
+            btnAbout.Location = new Point(646, 654);
+            btnAbout.Name = "btnAbout";
+            btnAbout.Size = new Size(129, 29);
+            btnAbout.TabIndex = 23;
+            btnAbout.Text = "Тухай";
+            btnAbout.UseVisualStyleBackColor = true;
+            btnAbout.Click += btnAbout_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(790, 712);
+            Controls.Add(btnAbout);
             Controls.Add(statusStrip1);
             Controls.Add(label8);
             Controls.Add(dgvSaved);
@@ -387,5 +399,6 @@
         private DataGridViewTextBoxColumn Column4;
         private DataGridViewTextBoxColumn Column5;
         private DataGridViewTextBoxColumn colSaved;
+        private Button btnAbout;
     }
 }
